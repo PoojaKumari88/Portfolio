@@ -12,7 +12,7 @@ import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Your Name | Portfolio",
+  title: "POOJA",
   description: "Personal portfolio website",
 };
 
